@@ -1,4 +1,0 @@
-{ "rewrites": [
-  { "source": "/gift/:id", "destination": "/index.html" },
-  { "source": "/preview", "destination": "/index.html" }
-] }
